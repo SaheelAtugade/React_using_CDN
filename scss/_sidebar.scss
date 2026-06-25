@@ -1,0 +1,21 @@
+.sidebar{
+    @include flex-center();
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 10;
+    left: -20%;
+    rotate: 270deg;
+    transform: translate(-50%);
+    width: 90vh;
+
+    p{
+        font-size: 16px;
+        font-weight: 500;
+        color: $dark4;
+    }
+    hr{
+        width: 50%;
+        background-color: $dark4;
+    }
+}

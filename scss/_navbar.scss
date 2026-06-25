@@ -1,0 +1,28 @@
+nav {
+  @include flex-center();
+
+  .navLeft {
+    @include flex-center();
+    gap: 100px;
+
+    #logo {
+      color: $dark1;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+
+      li {
+        cursor: pointer;
+        font-weight: 500;
+        color: $dark2;
+      }
+    }
+  }
+
+  a {
+    @include link-text();
+  }
+}
