@@ -1,6 +1,4 @@
 
-
-
 function hero(){
     return React.createElement('div',{className: 'hero'},
     React.createElement('div',{className: 'content'},
